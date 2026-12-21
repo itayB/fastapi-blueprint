@@ -5,23 +5,23 @@ description = "FastAPI service template"
 readme = "README.md"
 requires-python = ">=3.15"
 dependencies = [
-  "fastapi[standard]==0.162.0",
-  "pydantic==2.14.2",
-  "pydantic-settings==2.16.2",
-  "uvicorn[standard]==0.54.0",
+  "fastapi[standard]==0.168.3",
+  "pydantic==2.14.4",
+  "pydantic-settings==2.16.4",
+  "uvicorn[standard]==0.58.0",
 ]
 
 [dependency-groups]
 dev = [
-  "commitizen==4.19.3",
+  "commitizen==4.20.1",
   "deptry==0.25.1",
-  "mypy==2.4.1",
-  "prek==0.5.9",
-  "pyproject-fmt==2.30.3",
+  "mypy==2.5.0",
+  "prek==0.6.1",
+  "pyproject-fmt==2.31.6",
   "pytest==9.2.0",
   "pytest-cov==7.1.0",
-  "ruff==0.17.3",
-  "shellcheck-py==0.11.0.1",
+  "ruff==0.17.8",
+  "shellcheck-py==0.12.0.1",
   "vulture==2.16",
   "yamllint==1.38.0",
 ]
